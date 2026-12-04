@@ -287,7 +287,7 @@ else
   UV_CMD=''
 fi
 if [[ -n "$UV_CMD" ]]; then
-  if "$UV_CMD" python install 3.15.2 && "$UV_CMD" venv --python 3.15.2 "$PYENV_DIR"; then
+  if "$UV_CMD" python install 3.15.2 && "$UV_CMD" venv --seed --python 3.15.2 "$PYENV_DIR"; then
     "$PYENV_DIR/bin/python" -m ensurepip --upgrade >/dev/null 2>&1 || true
     "$PYENV_DIR/bin/python" -m pip install --upgrade pip wheel setuptools
     "$PYENV_DIR/bin/python" -m pip install \
