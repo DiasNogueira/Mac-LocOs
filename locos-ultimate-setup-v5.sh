@@ -93,7 +93,7 @@ if [[ ! -e /usr/sbin/policy-rc.d ]]; then
 fi
 sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
   ca-certificates curl wget git unzip xz-utils \
-  xrandr feh imagemagick \
+  x11-xserver-utils feh imagemagick \
   lightdm lightdm-gtk-greeter \
   lxappearance papirus-icon-theme \
   gtk2-engines-murrine gtk2-engines-pixbuf gnome-themes-extra \
